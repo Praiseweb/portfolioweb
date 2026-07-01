@@ -27,7 +27,14 @@ const SITE_TITLE = "Praise Fadero — Full-Stack Developer & Quantity Surveyor";
 const SITE_DESCRIPTION =
   "Full-stack developer with a Quantity Surveying background — builds PropTech, GovTech, and financial-modeling systems that both engineers and site teams can actually use.";
 
+const SITE_URL =
+  process.env.NEXT_PUBLIC_SITE_URL ??
+  (process.env.VERCEL_URL
+    ? `https://${process.env.VERCEL_URL}`
+    : "http://localhost:3000");
+
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: SITE_TITLE,
   description: SITE_DESCRIPTION,
   authors: [{ name: "Praise Fadero" }],
