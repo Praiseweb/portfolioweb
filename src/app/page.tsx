@@ -2,7 +2,7 @@ import { Mail } from "lucide-react";
 import { BootSequence } from "@/components/BootSequence";
 import { WarpField } from "@/components/effects/WarpField";
 import { Magnetic } from "@/components/effects/Magnetic";
-import { GithubIcon, LinkedinIcon } from "@/components/BrandIcons";
+import { GithubIcon, LinkedinIcon, TwitterIcon } from "@/components/BrandIcons";
 import { SectionTag } from "@/components/SectionTag";
 import { Nav } from "@/components/sections/Nav";
 import { Hero } from "@/components/sections/Hero";
@@ -17,7 +17,7 @@ import { siteConfig } from "@/data/site";
 const contactIcons: Record<
   string,
   React.ComponentType<{ className?: string }>
-> = { Mail, Linkedin: LinkedinIcon, Github: GithubIcon };
+> = { Mail, Linkedin: LinkedinIcon, Github: GithubIcon, Twitter: TwitterIcon };
 
 export default function Home() {
   return (

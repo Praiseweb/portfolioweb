@@ -1,7 +1,7 @@
 // Contact section links. Phone number intentionally omitted from the public
 // site (PORTFOLIO_PLAN §5 item 9 — spam risk; keep for direct outreach only).
 
-export type LucideIconName = "Mail" | "Linkedin" | "Github";
+export type LucideIconName = "Mail" | "Linkedin" | "Github" | "Twitter";
 
 export interface ContactLink {
   label: string;
@@ -16,6 +16,12 @@ export const contactLinks: ContactLink[] = [
     value: "faderopraise18@gmail.com",
     href: "mailto:faderopraise18@gmail.com",
     icon: "Mail",
+  },
+  {
+    label: "X (Twitter)",
+    value: "@praisefad",
+    href: "https://x.com/praisefad",
+    icon: "Twitter",
   },
   {
     label: "LinkedIn",

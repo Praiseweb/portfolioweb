@@ -30,7 +30,7 @@ export const siteConfig = {
   name: "Praise Fadero",
   /** Short logo mark. */
   monogram: "PF",
-  url: "https://praisefadero.dev",
+  url: "https://www.praisefadero.dev",
   headshotSrc: "/headshot.jpg",
   availability: {
     label: "AVAILABLE",
