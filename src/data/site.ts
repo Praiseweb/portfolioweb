@@ -30,10 +30,11 @@ export const siteConfig = {
   name: "Praise Fadero",
   /** Short logo mark. */
   monogram: "PF",
+  url: "https://praisefadero.dev",
   headshotSrc: "/headshot.jpg",
   availability: {
     label: "AVAILABLE",
-    detail: "Open to full-stack & PropTech roles",
+    detail: "Co-Founder @ Motion Studios · Open to full-stack & PropTech roles",
   },
 } as const;
 

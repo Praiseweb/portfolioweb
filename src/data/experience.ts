@@ -15,6 +15,12 @@ export interface ExperienceEntry {
 
 export const experience: ExperienceEntry[] = [
   {
+    role: "Co-Founder & CTO · Lead Developer",
+    org: "Motion Studios",
+    period: "2026 – Present",
+    category: "dev",
+  },
+  {
     role: "Full-Stack Developer (Contract)",
     org: "Litehouse / Ondo State Government",
     period: "Nov 2025 – Jan 2026",

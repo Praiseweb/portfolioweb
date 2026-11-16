@@ -24,6 +24,48 @@ export interface CaseStudy {
 
 export const caseStudies: CaseStudy[] = [
   {
+    slug: "automation-studio",
+    title: "Motion Studios · Automation Studio",
+    meta: "Co-Founder & CTO · 2026 – Present · motionstudios.cc",
+    link: "https://www.motionstudios.cc",
+    overview:
+      "Automation Studio is a commercial, production-grade video creation platform built for creators and digital studios. It combines a native Windows desktop engine (offline-capable, zero-subscription media processing via FFmpeg) with a cloud-grounded Web Studio to guide creators from a single idea to a fully rendered and published YouTube video in minutes.",
+    problem:
+      "Faceless video creation typically forces creators to juggle 4–5 disjointed tools: writing scripts in ChatGPT, generating audio in ElevenLabs, prompting image models, assembling timelines in Premiere or CapCut, and manually uploading to YouTube. The friction causes creator burnout and breaks brand consistency across long runs.",
+    approach:
+      "Marcus-Bello Rex and I co-founded Motion Studios to solve the entire workflow end-to-end. As CTO and Lead Developer, I architected a hybrid system: a lightweight, high-performance desktop application running on a local FastAPI engine packaged inside PyWebView, coupled with a full Next.js/Supabase cloud studio. The system orchestrates LLM script generation, multi-engine voiceover synthesis (including Fish Audio and Edge TTS), character consistency sheets, automated shot timing, and direct YouTube Data API publishing with YouTube AI compliance checks.",
+    highlights: [
+      {
+        title: "Hybrid desktop + cloud architecture",
+        body: "Local FastAPI engine with PyWebView for fast native rendering on Windows, backed by a cloud-synchronized Web Studio on Supabase and Vercel.",
+      },
+      {
+        title: "Multi-engine voiceover & audio alignment",
+        body: "Integrated multi-tier voice generation with sentence-level syllabic timing, word-level audio alignment, and zero-cost catalog previews.",
+      },
+      {
+        title: "End-to-end publishing pipeline",
+        body: "Full YouTube OAuth token handling, automated metadata generation, thumbnail prompt synthesis, and compliance checks respecting 2026 YouTube AI disclosure rules.",
+      },
+      {
+        title: "Robust local & cloud security",
+        body: "Windows DPAPI-encrypted token and credential storage locally, combined with PostgreSQL row-level security and HMAC-verified webhooks.",
+      },
+    ],
+    stack: [
+      "Python",
+      "FastAPI",
+      "Next.js 16",
+      "TypeScript",
+      "Supabase (PostgreSQL)",
+      "FFmpeg",
+      "PyWebView",
+      "Tailwind CSS",
+    ],
+    whyItMatters:
+      "Motion Studios represents full-cycle technical leadership — from low-level systems programming and video encoding pipelines to product design, cloud infrastructure, and commercial billing. It proves the ability to co-found, architect, and ship a complex, multi-platform product used by real paying creators.",
+  },
+  {
     slug: "cryptonavi",
     title: "CryptoNavi",
     meta: "Lead Full-Stack Developer & Founder · Jan 2025 – Present · cryptonaviapp.vercel.app",

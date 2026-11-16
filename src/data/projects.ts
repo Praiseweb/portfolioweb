@@ -23,6 +23,28 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    slug: "automation-studio",
+    name: "Motion Studios · Automation Studio",
+    role: "Co-Founder & CTO · Lead Developer",
+    period: "2026 – Present",
+    summary:
+      "A commercial AI video production suite (native Windows desktop application + cloud web studio) that automates scripting, neural voiceovers, storyboard generation, and YouTube publishing from a single prompt.",
+    stack: [
+      "Python",
+      "FastAPI",
+      "Next.js 16",
+      "TypeScript",
+      "Supabase",
+      "FFmpeg",
+      "PyWebView",
+    ],
+    link: "https://www.motionstudios.cc",
+    linkLabel: "motionstudios.cc",
+    featured: true,
+    confidential: false,
+    caseStudySlug: "automation-studio",
+  },
+  {
     slug: "cryptonavi",
     name: "CryptoNavi",
     role: "Lead Developer & Founder",
